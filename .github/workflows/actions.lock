@@ -8,7 +8,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'codecov/codecov-action@v7.1.1'
         - 'golangci/golangci-lint-action@v10.0.0'
-        - 'raviqqe/muffy@v0.5.13'
+        - 'raviqqe/muffy@v0.5.15'
         - 'streetsidesoftware/cspell-action@v10.0.0'
 dependencies:
     'actions/cache@v6.1.0':
@@ -38,9 +38,9 @@ dependencies:
         commit: 'sha1-7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6'
         owner_id: 35628013
         repo_id: 232539879
-    'raviqqe/muffy@v0.5.13':
-        ref: 'v0.5.13'
-        commit: 'sha1-0649d3053c06874e3560ccf128732d4fc629aeff'
+    'raviqqe/muffy@v0.5.15':
+        ref: 'v0.5.15'
+        commit: 'sha1-113f86283c704ec6e906d0b2c9868501a4fe397d'
         owner_id: 9584358
         repo_id: 972941557
         uses:
